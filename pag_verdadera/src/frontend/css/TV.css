@@ -1,0 +1,14 @@
+.image1{
+    background-image:url(../assets/images/Samsung\ Neo\ QLED\ 4k.jpg);
+    width: 15%;
+}
+
+.image2{
+    width: 15%;
+    background-image: url(../assets/images/Sony\ OLED\ Bravia\ XR.webp);
+}
+
+.image3{
+    background-image: url(../assets/images/Xiaomi\ Tv\ 4k.jpg);
+    width: 15%;
+}
